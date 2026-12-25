@@ -15,4 +15,3 @@ Encapsulation, inheritance, abstraction, polymorphism, method overriding, constr
 # Run
 Compile all Java files
 Main.java
-
